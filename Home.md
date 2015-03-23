@@ -33,7 +33,7 @@ The following are optional but make life more enjoyable:
 * git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
 * FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
-**Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation](cmd-line) before proceeding.
+**Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
 **Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
 `$ git clone git://github.com/marcelklehr/nodist.git`<br>
@@ -45,7 +45,7 @@ You do not need to use git to download software from GitHub. You can use the "Do
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
-[Open a terminal window.](cmd-line) Check if node is already installed by entering the following command.  
+[Open a terminal window.][cmd-line] Check if node is already installed by entering the following command.  
 `$ node -v `   
 If node is installed, a version number will be displayed. 
 
