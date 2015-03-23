@@ -111,7 +111,7 @@ After typing your command on the command line, press Enter or Return.
 
 Sometimes the commands you run in the terminal need to be run by a user with elevated permissions...
 
-###To run commands with elevated permissions:
+###<a name="elev-perm"></a>To run commands with elevated permissions:
 **In Windows:**  
 The technique you use will depend on your version of Windows. This guide explains [different ways to open a command prompt as administrator in Windows](http://www.askvg.com/guide-different-ways-to-open-command-prompt-as-administrator-in-windows/).
 
