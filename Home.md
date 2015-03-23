@@ -102,13 +102,40 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 
 ##<a name="3"></a>3. Run the Install Script
 
-It is essential that the MongoDB service has started and is running. Verify this before proceeding. Installatio will fail if the MongoDB service has stopped.
+It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
 [Navigate to the folder](cmd-line) where you copied the adapt_authoring project and run the following command:  
 `$ npm install`  
-If the script completes successfully, you should be ready to run the authoring tool. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>.
+Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
+
+The final script will help you configure the authoring tool. Most configuration questions will appear with a default answer already in place. And most times you can just accept the default values by pressing the Enter key. The only input you are required to provide are an email address and password for the super user account. (The questions about the super user account is not the same as the SMTP service or the master tenant.) The super user's email address and password will be used to login to the authoring tool. 
+>**Note:**  
+>FFmpeg is not used by default. When the question "Will ffmpeg be used?" N for no will appear as the default. If FFmpeg is installed and you want to use it, type Y before pressing the Enter key.
+
+>**Note:**  
+>In the future the authoring tool will be able to send notifications via e-mail. Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. Because this is not yet functioning, your responses have no impact. Accept the default of "none" for the SMTP service and leave the others blank.  
+
+[Run the following command.](cmd-line)  
+`$ node install`  
+
+If all goes well, you'll receive the following message:  
+`Done, without errors.`  
+And you'll be instructed to  
+`Run the command 'node server' (or 'foreman start' if using heroku toolbelt) to start your instance.`  
 
 ##<a name="4"></a>4. Run the Application
-When you run the authoring tool the first time, you'll be asked some configuration questions.
+First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
+
+1. [Run the following command.](cmd-line)  
+`$ node server`  
+As the server starts, it will report in the terminal:  
+`Server started listening on port 5000`  
+If your server is listening on a different port, take note of it.
+
+2. Now open your favorite (standards compliant) web browser. In the address bar type:   
+`localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
+Press Enter.
+
+When the login page appears, enter the super user's e-mail address and password.
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
