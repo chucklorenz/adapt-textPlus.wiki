@@ -7,13 +7,13 @@ Installing the authoring tool is getting easier and easier; however, it still re
 1. **<a href="#1">Install prerequisites.</a>**<br>
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
-2. **<a href="#2">Clone the Adapt authoring project.</a>**<br>
+2. **<a href="#2">Clone the adapt_authoring project.</a>**  
 We’ll download the code from its repository on GitHub.
 
-3. **Run the install script.**<br>
+3. **<a href="#3">Run the install script.</a>**  
 The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make a connections between all the pieces.
 
-4. **Run the application.**<br>
+4. **Run the application.**  
  By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
 
 ____________
@@ -73,11 +73,31 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 
 To install:  
 `$ npm install -g grunt-cli`  
-`$ npm install -g adapt-cli`
+`$ npm install -g adapt-cli`  
+Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](cmd-line). 
 
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
 <a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>
+
+##<a name="2"></a>2. Clone the Adapt_Authoring Project
+
+The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
+> **Note:**
+> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. You want to copy the Develop branch.
+
+1. Create a folder on your computer for the authoring tool. 
+
+2. Copy the adapt_authoring code to your newly created folder using one of the following methods:
+
+    **Using git:**  
+    Using the [command prompt, navigate to your newly created folder](cmd-line) in order to make it the current working directory. Then run the following command.
+`git clone https://github.com/adaptlearning/adapt_authoring.git`
+
+    **Not using git:**  
+    Using your browser, go to the <a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring repository</a> on GitHub. <img src="../images/download_zip_btn.jpg" align="right" /> Click the "Download ZIP" button located in the sidebar on the right.  Extract the downloaded compressed file. Move its contents to your newly created folder.
+
+##<a name="3"></a>3. Run the Install Script
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
