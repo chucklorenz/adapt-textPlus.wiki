@@ -78,4 +78,6 @@ To install:
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
+<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>
+
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
