@@ -20,14 +20,14 @@ ____________
 
 ##1. Install Prerequisites
 The authoring tool will not run without the following:
-* Node.js
-* grunt-cli
-* adapt-cli
-* MongoDB
+* Node.js https://nodejs.org/
+* grunt-cli http://gruntjs.com/getting-started
+* adapt-cli https://github.com/adaptlearning/adapt-cli
+* MongoDB http://docs.mongodb.org/manual/
 
 The following are optional but make life more enjoyable:
-* git
-* FFmpeg
+* git http://git-scm.com/downloads
+* FFmpeg https://www.ffmpeg.org/index.html
 
 If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
@@ -42,7 +42,7 @@ You do not need to use git to download software from GitHub. You can use the "Do
 > Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing.md#check-version)</td>
 
 ###Install Node.js
-*[Node] plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
+*[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
 
 **The node version required by the authoring tool is v0.10.33.**
 It is likely that other versions will be acceptable in the future, but not today. How to change your version of Node? Broadly speaking, you uninstall the current version [(from Windows](http://sixrevisions.com/web-development/installing-node-windows/);[ from OS X and Linux](http://blog.tunwinnaing.x10.mx/blog/2014/how-to-completely-uninstall-node-js-mac-os-x/)) and [install the required version](http://nodejs.org/dist/v0.10.33/). However, if you spend a few extra minutes to install a node version manager, we think you’ll be saving time and energy in the long run.
