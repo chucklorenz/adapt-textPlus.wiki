@@ -124,7 +124,7 @@ If sudo does not work, check with your systems administrator.
 ###What if I enter a misspelled command?
 Generally speaking, the program will report back with an error message or tell you that the command was not recognized. Read through the message to determine if it was caused by an innocuous typo or by something more serious. If simply a typo, retype your command and try again.
 
-###Interrupting a Command
+###<a name="ctrl-c"></a>Interrupting a Command
 When a command finishes, it returns control to the command prompt. The command prompt will reappear, and you’ll be able to enter another command. Sometimes a command starts a process that seems to get stuck or encounters an error. It does not look like it will ever return to the command prompt.  
 To interrupt a process, press: Ctrl+C  
 *Take responsibility for your own actions because using this command in certain circumstances can have undesirable consequences, such as computer crashes and lost data.*
