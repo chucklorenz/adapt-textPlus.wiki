@@ -20,18 +20,18 @@ ____________
 
 ##<a name="1"></a>1. Install Prerequisites
 The authoring tool will not run without the following:
-* Node.js <a href="https://nodejs.org/" target="_blank">https://nodejs.org/</a>
-* grunt-cli http://gruntjs.com/getting-started
-* adapt-cli https://github.com/adaptlearning/adapt-cli
-* MongoDB http://docs.mongodb.org/manual/
+* Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
+* grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
+* adapt-cli <a href="https://github.com/adaptlearning/adapt-cli" target="_blank">github.com/adaptlearning/adapt-cli</a>
+* MongoDB <a href="http://docs.mongodb.org/manual/" target="_blank">docs.mongodb.org/manual</a>
 
 The following are optional but make life more enjoyable:
-* git http://git-scm.com/downloads
-* FFmpeg https://www.ffmpeg.org/index.html
+* git <a href="http://git-scm.com/downloads" target="_blank">git-scm.com/downloads</a>
+* FFmpeg <a href="https://www.ffmpeg.org/index.html" target="_blank">www.ffmpeg.org/index.html</a>
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-**Using git.** [Git](http://git-scm.com) is a free source code versioning and control program. It also facilitates accessing software that is hosted on [GitHub.com](https://github.com). Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
+**Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
 `$ git clone git://github.com/marcelklehr/nodist.git`<br>
 Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  <br>
 `$ git --version`<br>
