@@ -13,7 +13,7 @@ We’ll download the code from its repository on GitHub.
 3. **<a href="#3">Run the install script.</a>**  
 The install script will use the prerequisite software you installed to find instructions within the project code. It will download more components and make a connections between all the pieces.
 
-4. **Run the application.**  
+4. **<a href="#4">Run the application.</a>**  
  By this point we’ll have all the project pieces in place. In order to access the authoring tool, we need three things running: the database, a web server, and a browser. We’ll get these going, then log in to the authoring tool.
 
 ____________
@@ -79,7 +79,9 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
-<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>
+<a href="http://docs.mongodb.org/manual/installation/#installation-guides" target="_blank">MongoDB Installation Guides</a>  
+>**Tip:**  
+>System administrators might find <a href="" target="_blank">Robomongo</a> helpful. Adapt core developers have.
 
 ##<a name="2"></a>2. Clone the Adapt_Authoring Project
 
@@ -92,14 +94,21 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 2. Copy the adapt_authoring code to your newly created folder using one of the following methods:
 
     **Using git:**  
-    Using the [command prompt, navigate to your newly created folder](cmd-line) in order to make it the current working directory. Then run the following command.
-`git clone https://github.com/adaptlearning/adapt_authoring.git`
+    Using the [command prompt, navigate to your newly created folder](cmd-line) in order to make it the current working directory. Then run the following command.  
+`$ git clone https://github.com/adaptlearning/adapt_authoring.git`
 
     **Not using git:**  
     Using your browser, go to the <a href="https://github.com/adaptlearning/adapt_authoring" target="_blank">adapt_authoring repository</a> on GitHub. <img src="../images/download_zip_btn.jpg" align="right" /> Click the "Download ZIP" button located in the sidebar on the right.  Extract the downloaded compressed file. Move its contents to your newly created folder.
 
 ##<a name="3"></a>3. Run the Install Script
 
-It is essential that the MongoDB service has started and is running. Verify this before proceeding
+It is essential that the MongoDB service has started and is running. Verify this before proceeding. Installatio will fail if the MongoDB service has stopped.
+
+[Navigate to the folder](cmd-line) where you copied the adapt_authoring project and run the following command:  
+`$ npm install`  
+If the script completes successfully, you should be ready to run the authoring tool. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>.
+
+##<a name="4"></a>4. Run the Application
+When you run the authoring tool the first time, you'll be asked some configuration questions.
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
