@@ -87,7 +87,7 @@ Including the `-g` tells npm to install the CLI globally. That means you will be
 
 The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt_authoring) on GitHub. You need a copy of it on your computer.   
 > **Note:**
-> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. You want to copy the Develop branch.
+> Although it is usual to copy the Master branch of repositories on GitHub, the authoring tool is still in pre-release development and testing. You need to copy the Develop branch.
 
 1. Create a folder on your computer for the authoring tool. 
 
