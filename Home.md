@@ -31,7 +31,7 @@ The following are optional but make life more enjoyable:
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-**Using git.** [Git](http://git-scm.com) is a free source code versioning and control program. It also facilitates accessing software that is hosted on [GitHub.com](https://github.com). Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
+**Using git.** [Git](http://git-scm.com, "target=_blank") is a free source code versioning and control program. It also facilitates accessing software that is hosted on [GitHub.com](https://github.com). Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
 `$ git clone git://github.com/marcelklehr/nodist.git`<br>
 Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  <br>
 `$ git --version`<br>
