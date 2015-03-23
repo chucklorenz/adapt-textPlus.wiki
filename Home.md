@@ -29,9 +29,9 @@ The following are optional but make life more enjoyable:
 * git http://git-scm.com/downloads
 * FFmpeg https://www.ffmpeg.org/index.html
 
-If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
+**Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-[Git](http://git-scm.com) is a free source code versioning and control program. It also facilitates accessing software that is hosted on [GitHub.com](https://github.com). Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
+**Using git.** [Git](http://git-scm.com) is a free source code versioning and control program. It also facilitates accessing software that is hosted on [GitHub.com](https://github.com). Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
 `$ git clone git://github.com/marcelklehr/nodist.git`<br>
 Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  <br>
 `$ git --version`<br>
@@ -43,6 +43,10 @@ You do not need to use git to download software from GitHub. You can use the "Do
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
+
+[Open a terminal window.](enough-command-line-for-installation.md) Check if node is already installed by entering the following command.  
+`$ node -v `   
+If node is installed, a version number will be displayed. 
 
 **The node version required by the authoring tool is v0.10.33.**
 It is likely that other versions will be acceptable in the future, but not today. How to change your version of Node? Broadly speaking, you uninstall the current version [(from Windows](http://sixrevisions.com/web-development/installing-node-windows/);[ from OS X and Linux](http://blog.tunwinnaing.x10.mx/blog/2014/how-to-completely-uninstall-node-js-mac-os-x/)) and [install the required version](http://nodejs.org/dist/v0.10.33/). However, if you spend a few extra minutes to install a node version manager, we think you’ll be saving time and energy in the long run.
@@ -71,6 +75,6 @@ To install:
 `$ npm install -g adapt-cli`
 
 ###Install MongoDB
-*When you make selections in the authoring tool and enter course content, it is saved in a database called MongoDB.* 
+*When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
