@@ -74,7 +74,7 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 To install:  
 `$ npm install -g grunt-cli`  
 `$ npm install -g adapt-cli`  
-Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions][cmd-line]. 
+Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](Just-Enough-Command-Line-for-Installing#elev-perm). 
 
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
@@ -131,11 +131,12 @@ First you're going to start the web server that comes with Node; and then you're
 As the server starts, it will report in the terminal:  
 `Server started listening on port 5000`  
 If your server is listening on a different port, take note of it.
+(To stop the server, make the terminal the active window, then [press Ctrl+C](Just-Enough-Command-Line-for-Installing#ctrl-c).)
 
 2. Now open your favorite (standards compliant) web browser. In the address bar type:   
 `localhost:5000` (If your server is listening on a different port, substitute that number for 5000.)    
 Press Enter.
 
-When the login page appears, enter the super user's e-mail address and password.
+When the login page appears, enter the super user's e-mail address and password. 
 
 [cmd-line]: Just-Enough-Command-Line-for-Installing
