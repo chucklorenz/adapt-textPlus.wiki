@@ -35,11 +35,11 @@ The following are optional but make life more enjoyable:
 
 **Using the command line.** If you are new to using the command line or if your command line skills are rusty, [read this explanation][cmd-line] before proceeding.
 
-**Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  <br>
-`$ git clone git://github.com/marcelklehr/nodist.git`<br>
-Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window](cmd-line) and enter the following command.  <br>
-`$ git --version`<br>
-If git is installed, a version number will be displayed. <br>
+**Using git.** <a href="http://git-scm.com" target="_blank">Git</a> is a free source code versioning and control program. It also facilitates accessing software that is hosted on <a href="https://github.com" target="_blank">GitHub.com</a>. Adapt source code and most of the code it depends on is hosted here on GitHub. Git commands begin with the word <code>git</code>, as in the following example.  
+`$ git clone git://github.com/marcelklehr/nodist.git`  
+Such commands will not work if git is not installed. To check if git is already installed, [open a terminal window][cmd-line] and enter the following command.  
+`$ git --version`  
+If git is installed, a version number will be displayed.  
 You do not need to use git to download software from GitHub. You can use the "Download ZIP" button found on each GitHub repository page.
 
 ###Install Node.js
@@ -57,7 +57,7 @@ Node version managers, such as [nodist (Windows)](https://github.com/marcelklehr
 ###Verify npm is installed
 *The node package manager (npm) is used to download and install the stuff the authoring tool depends on. It comes with Node.js, so we simply want to make sure that nothing prevented it from installing.*
 
-[Open a terminal window.](cmd-line) Check if npm is installed by entering the following command.  
+[Open a terminal window.][cmd-line] Check if npm is installed by entering the following command.  
 `$ npm -v`  
 If npm is installed, a version number will be displayed. If not, you’ll need to troubleshoot. Because npm is installed along with Node.js, it is likely that node did not install correctly. Consider reinstalling node.
 
@@ -74,7 +74,7 @@ If npm is installed, a version number will be displayed. If not, you’ll need t
 To install:  
 `$ npm install -g grunt-cli`  
 `$ npm install -g adapt-cli`  
-Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions](cmd-line). 
+Including the `-g` tells npm to install the CLI globally. That means you will be able to issue commands to these programs no matter what folder is your current working directory. If the command fails, try [running it again with elevated permissions][cmd-line]. 
 
 ###Install MongoDB
 *When you make selections in the authoring tool and enter course content, all of it is saved in a database called MongoDB.* 
@@ -94,7 +94,7 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 2. Copy the adapt_authoring code to your newly created folder using one of the following methods:
 
     **Using git:**  
-    Using the [command prompt, navigate to your newly created folder](cmd-line) in order to make it the current working directory. Then run the following command.  
+    Using the [command prompt, navigate to your newly created folder][cmd-line] in order to make it the current working directory. Then run the following command.  
 `$ git clone https://github.com/adaptlearning/adapt_authoring.git`
 
     **Not using git:**  
@@ -104,7 +104,7 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 
 It is essential that you verify that the MongoDB service has started and is running. Installation will fail if the MongoDB service has stopped.
 
-[Navigate to the folder](cmd-line) where you copied the adapt_authoring project and run the following command:  
+[Navigate to the folder][cmd-line] where you copied the adapt_authoring project and run the following command:  
 `$ npm install`  
 Be patient; it can take a few minutes to complete. If any error occurs, read the output. Determine if you forgot to install one of the prerequisites or if one failed to install properly. If you need assistance troubleshooting, consult the Adapt community's <a href="" target="_blank">Technical Discussion Forum</a>. If this script completes successfully, you get to run the install script. 
 
@@ -115,7 +115,7 @@ The final script will help you configure the authoring tool. Most configuration 
 >**Note:**  
 >In the future the authoring tool will be able to send notifications via e-mail. Configuration questions will ask about SMTP service, SMTP username, SMTP password, and Sender email address. Because this is not yet functioning, your responses have no impact. Accept the default of "none" for the SMTP service and leave the others blank.  
 
-[Run the following command.](cmd-line)  
+[Run the following command.][cmd-line]  
 `$ node install`  
 
 If all goes well, you'll receive the following message:  
@@ -126,7 +126,7 @@ And you'll be instructed to
 ##<a name="4"></a>4. Run the Application
 First you're going to start the web server that comes with Node; and then you're going to use a browser to access the authoring tool.
 
-1. [Run the following command.](cmd-line)  
+1. [Run the following command.][cmd-line] 
 `$ node server`  
 As the server starts, it will report in the terminal:  
 `Server started listening on port 5000`  
