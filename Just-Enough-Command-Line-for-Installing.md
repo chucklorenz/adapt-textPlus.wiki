@@ -4,12 +4,14 @@ It goes by various names: terminal, command line, bash, shell, PowerShell; and l
 <table border="0">
 <tr>
 <td border="0">
-![Window’s Command Prompt](https://github.com/adaptlearning/adapt_authoring/wiki/images/cmd_basic.jpg)
+![Window’s Command Prompt](https://github.com/adaptlearning/  
+adapt_authoring/wiki/images/cmd_basic.jpg)
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Mac OS X’s Terminal](https://github.com/adaptlearning/adapt_authoring/wiki/images/terml_basic.jpg)
+![Mac OS X’s Terminal](https://github.com/adaptlearning/  
+adapt_authoring/wiki/images/terml_basic.jpg)
 </td>
 </tr>
 <tr>
@@ -30,23 +32,27 @@ Mac OS X’s Terminal
 <tr>
 <td border="0">
 <strong>In Windows:</strong><br>
-In the Search box, type "Command Prompt", then in the list of results, double-click Command Prompt.
+In the Search box, type "Command Prompt", then in the  
+list of results, double-click Command Prompt.
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
 <strong>In OS X:</strong><br>
-Open the Applications folder and then the Utilities folder. Click on Terminal.app
+Open the Applications folder and then the Utilities  
+folder. Click on Terminal.app
 </td>
 </tr>
 <tr>
 <td border="0">
-![Window Search box](https://github.com/adaptlearning/adapt_authoring/wiki/images/windows_search.jpg)
+![Window Search box](https://github.com/adaptlearning/adapt_authoring  
+/wiki/images/windows_search.jpg)
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Mac's Terminal](https://github.com/adaptlearning/adapt_authoring/wiki/images/terminal_app.jpg)<br>
+![Mac's Terminal](https://github.com/adaptlearning/adapt_authoring/  
+wiki/images/terminal_app.jpg)<br>
 Terminal.app
 </td>
 </tr>
@@ -63,12 +69,16 @@ The lowest line in the terminal displays the current working directory--the fold
 <table border="0">
 <tr>
 <td border="0">
-![Command Prompt with current working directory circled](https://github.com/adaptlearning/adapt_authoring/wiki/images/cmd_cwd.jpg)
+![Command Prompt with current working  
+directory circled](https://github.com/adaptlearning/  
+adapt_authoring/wiki/images/cmd_cwd.jpg)
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Terminal with current working directory circled](https://github.com/adaptlearning/adapt_authoring/wiki/images/terml_cwd.jpg)
+![Terminal with current working directory circled]  
+(https://github.com/adaptlearning/adapt_authoring/  
+wiki/images/terml_cwd.jpg)
 </td>
 </tr>
 </table>
@@ -82,12 +92,16 @@ The dollar sign is not typed as part of the command.<br>
 <table border="0">
 <tr>
 <td border="0">
-![Command Prompt with typed command](https://github.com/adaptlearning/adapt_authoring/wiki/images/cmd_npm.jpg)
+![Command Prompt with typed command]  
+(https://github.com/adaptlearning/adapt_authoring  
+/wiki/images/cmd_npm.jpg)
 </td>
 <td border="0" width="10px">
 </td>
 <td border="0">
-![Terminal with with typed command](https://github.com/adaptlearning/adapt_authoring/wiki/images/terml_npm.jpg)
+![Terminal with with typed command]  
+(https://github.com/adaptlearning/adapt_authoring  
+/wiki/images/terml_npm.jpg)
 </td>
 </tr>
 </table>
