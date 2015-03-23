@@ -19,6 +19,10 @@ The install script will use the prerequisite software you installed to find inst
 ____________
 
 ##<a name="1"></a>1. Install Prerequisites
+
+> **Tip:**
+> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing.md#check-version)
+
 The authoring tool will not run without the following:
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
 * grunt-cli <a href="http://gruntjs.com/" target="_blank">gruntjs.com/getting-started</a>
@@ -37,9 +41,6 @@ Such commands will not work if git is not installed. To check if git is already 
 `$ git --version`<br>
 If git is installed, a version number will be displayed. <br>
 You do not need to use git to download software from GitHub. You can use the "Download ZIP" button found on each GitHub repository page.
-
-> **Tip:**
-> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing.md#check-version)</td>
 
 ###Install Node.js
 *[Node](https://nodejs.org/) plays two important roles: it gives us the node package manager (npm) that will download and install other modules & plugins that the authoring tool requires; and it provides a light-weight web server that will run the tool’s code.*
