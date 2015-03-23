@@ -100,4 +100,6 @@ The Adapt authoring tool is hosted [here](https://github.com/adaptlearning/adapt
 
 ##<a name="3"></a>3. Run the Install Script
 
+It is essential that the MongoDB service has started and is running. Verify this before proceeding
+
 [cmd-line]: Just-Enough-Command-Line-for-Installing.md
