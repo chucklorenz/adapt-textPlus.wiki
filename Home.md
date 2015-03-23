@@ -4,7 +4,7 @@ The authoring tool is in pre-release development and testing. That means the dev
 Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s when the fun starts.
 
 ##Installation Overview
-1. **<a href="#1">Install prerequisites.</a>**<br>
+1. **<a href="#1">Install prerequisites.</a>**  
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
 2. **<a href="#2">Clone the adapt_authoring project.</a>**  
@@ -21,7 +21,7 @@ ____________
 ##<a name="1"></a>1. Install Prerequisites
 
 > **Tip:**
-> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing.md#check-version)
+> Some of these prerequisites come preinstalled with certain operating systems. Before installing, verify if it is already installed by [checking for its version.](Just-Enough-Command-Line-for-Installing#check-version)
 
 The authoring tool will not run without the following:
 * Node.js <a href="http://nodejs.org/" target="_blank">nodejs.org</a>
