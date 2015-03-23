@@ -138,4 +138,4 @@ Press Enter.
 
 When the login page appears, enter the super user's e-mail address and password.
 
-[cmd-line]: Just-Enough-Command-Line-for-Installing.md
+[cmd-line]: Just-Enough-Command-Line-for-Installing
