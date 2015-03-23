@@ -1,13 +1,13 @@
 ##Introduction
 The authoring tool is in pre-lease development and testing. That means the developers are proud of how far their work has progressed, but are not yet satisfied with where it is. There are still features to be added and bugs to be worked out. But it works!
 
-Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s where the fun starts.
+Installing the authoring tool is getting easier and easier; however, it still requires the installer to take steps that are typically hidden within a packaged installer. If you’re not intimidated by techie things, following these directions will get you up and running the authoring tool. And that’s when the fun starts.
 
 ##Installation Overview
-1. **Install prerequisites.**<br>
+1. **<a href="#1">Install prerequisites.</a>**<br>
 The authoring tool and the Adapt framework depend on other software to run. We’ve got to make sure these are in place first.
 
-2. **Clone the Adapt authoring project.**<br>
+2. **<a href="#2">Clone the Adapt authoring project.</a>**<br>
 We’ll download the code from its repository on GitHub.
 
 3. **Run the install script.**<br>
@@ -18,7 +18,7 @@ The install script will use the prerequisite software you installed to find inst
 
 ____________
 
-##1. Install Prerequisites
+##<a name="1"></a>1. Install Prerequisites
 The authoring tool will not run without the following:
 * Node.js https://nodejs.org/
 * grunt-cli http://gruntjs.com/getting-started
